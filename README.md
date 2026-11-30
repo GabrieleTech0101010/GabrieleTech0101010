@@ -1,7 +1,7 @@
 <p align="center">
-  <img src="banner_v2.svg" alt="" width="100%">
+  <img src="![Uploading terminal.svg…]()
+" alt="Terminal: Gabriele0101010" width="80%">
 </p>
-<img width="621" height="188" alt="Schermata 2026-11-30 alle 10 45 06" src="https://github.com/user-attachments/assets/1892a6e7-ecf3-42d3-8142-be57bf5f087f" />
 
 ## Hi, I'm Gabriele 👋
 
