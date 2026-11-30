@@ -1,7 +1,6 @@
 <p align="center">
-  <img src="![Uploading terminal(1).svg…]()
-" alt="Terminal: Gabriele0101010" width="80%">
-</p>
+
+
 
 ## Hi, I'm Gabriele 👋
 
